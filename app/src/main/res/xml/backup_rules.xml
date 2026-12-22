@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- backup_rules.xml — Backup exclusion rules -->
+<!-- BS-Cheat Native — TIKI Build -->
+
+<full-backup-content>
+    <!-- Exclude config — jangan backup konfigurasi cheat -->
+    <exclude domain="sharedpref" path="bscheat_config.xml" />
+    <exclude domain="sharedpref" path="bscheat_offsets.xml" />
+    <exclude domain="file" path="logs/" />
+</full-backup-content>
