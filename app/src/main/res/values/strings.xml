@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- strings.xml — String resources -->
+<!-- BS-Cheat Native — TIKI Build -->
+
+<resources>
+    <string name="app_name">BS-Cheat</string>
+    <string name="app_subtitle">Blood Strike Native Cheat</string>
+
+    <!-- MainActivity -->
+    <string name="btn_start_service">Start Cheat</string>
+    <string name="btn_stop_service">Stop Cheat</string>
+    <string name="btn_open_overlay">Open Overlay</string>
+    <string name="btn_settings">Settings</string>
+    <string name="status_service_running">Service: RUNNING</string>
+    <string name="status_service_stopped">Service: STOPPED</string>
+    <string name="status_game_running">Game: RUNNING</string>
+    <string name="status_game_not_running">Game: NOT RUNNING</string>
+    <string name="perm_overlay_required">Overlay permission required</string>
+    <string name="perm_notification_required">Notification permission required</string>
+    <string name="notification_channel_name">BS-Cheat Service</string>
+    <string name="notification_channel_desc">Keep cheat process alive</string>
+    <string name="notification_title">BS-Cheat Active</string>
+    <string name="notification_text">Aimlock service berjalan</string>
+
+    <!-- Floating menu -->
+    <string name="menu_title">BS-Cheat</string>
+    <string name="menu_aimlock">Aimlock</string>
+    <string name="menu_esp">ESP</string>
+    <string name="menu_mode">Mode</string>
+    <string name="menu_mode_santai">Santai</string>
+    <string name="menu_mode_agresif">Agresif</string>
+    <string name="menu_target">Target</string>
+    <string name="menu_target_head">Head</string>
+    <string name="menu_target_chest">Chest</string>
+    <string name="menu_target_pelvis">Pelvis</string>
+    <string name="menu_skin_unlock">Skin Unlock</string>
+    <string name="menu_close">Close</string>
+    <string name="menu_minimize">Minimize</string>
+
+    <!-- Floating button -->
+    <string name="floating_button_label">BS</string>
+
+    <!-- Config -->
+    <string name="pref_key_aim_on">aim_on</string>
+    <string name="pref_key_esp_on">esp_on</string>
+    <string name="pref_key_mode">mode</string>
+    <string name="pref_key_target_bone">target_bone</string>
+    <string name="pref_key_skin_unlock">skin_unlock</string>
+    <string name="pref_key_smoothness_santai">smoothness_santai</string>
+    <string name="pref_key_smoothness_agresif">smoothness_agresif</string>
+    <string name="pref_key_fov">fov</string>
+    <string name="pref_key_reaction_santai">reaction_santai</string>
+    <string name="pref_key_reaction_agresif">reaction_agresif</string>
+    <string name="pref_key_headshot_cap">headshot_cap</string>
+    <string name="pref_key_jitter">jitter</string>
+
+    <!-- Notifications -->
+    <string name="notif_id">1001</string>
+    <string name="notif_channel_id">bscheat_service</string>
+
+    <!-- Errors -->
+    <string name="error_native_load">Native library failed to load</string>
+    <string name="error_game_not_found">Blood Strike process not found</string>
+    <string name="error_overlay_permission">Overlay permission belum diberikan</string>
+</resources>
